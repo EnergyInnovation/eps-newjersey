@@ -1,5 +1,5 @@
 Unit: dimensionless (share of vehicles),LDVs,HDVs,aircraft,rail,ships,motorbikes
-Alabama,0,0,0,0,0,0
+New Jersey (subregion1),1,1,1,1,1,1
 Alaska ,0,0,0,0,0,0
 Arizona,0,0,0,0,0,0
 Arkansas,0,0,0,0,0,0
@@ -29,7 +29,7 @@ Montana ,0,0,0,0,0,0
 Nebraska,0,0,0,0,0,0
 Nevada ,0,0,0,0,0,0
 New Hampshire,0,0,0,0,0,0
-New Jersey ,1,1,1,1,1,1
+subregion31,0,0,0,0,0,0
 New Mexico,0,0,0,0,0,0
 New York ,0,0,0,0,0,0
 North Carolina,0,0,0,0,0,0
